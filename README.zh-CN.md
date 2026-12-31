@@ -1,0 +1,85 @@
+![Melvor2Aurora · Homestead / 农牧总管](media/cover.png)
+
+# Melvor2Aurora-Homestead
+
+**02 / Homestead · 农牧总管 · v0.1.0**
+[English](#english) · [简体中文](#简体中文) · [Screenshots / 游戏截图](#游戏截图) · [Downloads / 下载](https://github.com/transbot/Melvor2Aurora-Homestead/releases/latest) · [Source / 源码](https://github.com/transbot/Melvor2Aurora-Homestead)
+
+## 简体中文
+
+进入角色后按 **F7**，在一个窗口里查看作物、种子库存、磨坊和牧场。再按 **F7** 或 **Esc** 关闭。
+
+- 点一次按钮，就能给可浇水的地块浇水、收获成熟作物，或抚摸想要互动的动物。仓库满了，腾出空间后再点收获即可。
+- 维修前先看各座围栏的费用。清单只列出当前材料和金币够一起修好的围栏。点确认才会扣费，也可以取消。费用变了或围栏重建了，需要重新确认。
+- 可为已种植或已选作物的种子设置库存提醒，设为 0 就能关闭。每次进入角色后可以单独设置。
+- 操作会影响当前角色的存档。卸载无法撤销收获或退还维修费用。插件不会在后台种植、购买或自动维修。
+
+### 游戏截图
+
+同一个面板里可以查看维修报价、种子库存提醒和作物剩余时间。 截图来自 v0.1.0 的测试存档，点击图片可查看原图。 [在 GitHub 查看图集](https://github.com/transbot/Melvor2Aurora-Homestead/tree/main/media/screenshots)
+
+| 英语 | 简体中文 |
+| :---: | :---: |
+| [![农牧总管 · 英语](media/screenshots/en_GB.png)](media/screenshots/en_GB.png) | [![农牧总管 · 简体中文](media/screenshots/zh_CN.png)](media/screenshots/zh_CN.png) |
+
+| 日语 | 韩语 |
+| :---: | :---: |
+| [![农牧总管 · 日语](media/screenshots/ja_JP.png)](media/screenshots/ja_JP.png) | [![农牧总管 · 韩语](media/screenshots/ko_KR.png)](media/screenshots/ko_KR.png) |
+
+<details>
+<summary>更多截图 · 德语、法语、西班牙语、巴西葡萄牙语</summary>
+
+| 德语 | 法语 |
+| :---: | :---: |
+| [![农牧总管 · 德语](media/screenshots/de_DE.png)](media/screenshots/de_DE.png) | [![农牧总管 · 法语](media/screenshots/fr_FR.png)](media/screenshots/fr_FR.png) |
+
+| 西班牙语 | 巴西葡萄牙语 |
+| :---: | :---: |
+| [![农牧总管 · 西班牙语](media/screenshots/es_ES.png)](media/screenshots/es_ES.png) | [![农牧总管 · 巴西葡萄牙语](media/screenshots/pt_BR.png)](media/screenshots/pt_BR.png) |
+
+</details>
+
+### 在 Windows 上安装
+
+已在 Windows x64 的《梅尔沃放置 2》v0.11.9-alpha.7 测试。面板支持 13 种语言。
+
+1. 备份存档并退出游戏。把 [**Melvor2Aurora-Homestead-0.1.0-win64.zip**](https://github.com/transbot/Melvor2Aurora-Homestead/releases/latest) 完整解压到游戏目录外的单独文件夹。压缩包自带 Aurora 加载组件。
+2. 双击 `install.cmd`，选择要安装的游戏版本，保留解压目录。使用命令提示符也可以直接运行 `install.cmd -Target Retail` 安装到正式版，或运行 `install.cmd -Target Playtest` 安装到测试版。若要指定目录，把包含 `Melvor2.exe` 的游戏文件夹拖到 `install.cmd` 上即可。
+3. 照常启动游戏。在标题界面和离线结算期间，快捷键不生效。切换到另一个 Aurora 独立面板时，前一个面板会自动关闭。
+4. 卸载时先退出游戏，在原解压目录运行 `uninstall.cmd`，选择安装时的游戏版本。每个 Aurora 模块都应单独解压。
+
+**语言和更新** · 面板跟随游戏语言。[Aurora 多语言插件](https://github.com/transbot/Melvor2Aurora-Localization)可按需安装。若游戏更新后缺少启动文件，请退出游戏并重新运行安装脚本。如果脚本提示存在未知文件或文件已被修改，请保留报错信息，避免手动覆盖游戏文件。
+
+**[反馈](https://github.com/transbot/Melvor2Aurora-Homestead/issues)** · 请写明游戏及插件版本、语言、操作步骤、预期结果和实际结果。截图请先遮住个人信息，无需上传存档或游戏文件。
+
+**从源码构建** · 需要 Windows x64、.NET 10 SDK、Python 3.12 和本机游戏中的托管程序集。离线检查可运行 `python -B -m unittest discover -s tests` 和 `dotnet run --project tests/Logic.csproj -c Release`。在 PowerShell 中，将 `$ManagedDir` 设为同时包含 `GamesByMalcs.Melvor2.dll` 和 `GodotSharp.dll` 的目录，再运行 `.\build.ps1 -ManagedDir $ManagedDir`。唯一的 Windows 安装包会输出到 `artifacts/release`。
+
+本插件由《梅尔沃放置 2》社区制作，非官方出品。代码采用 [MIT 许可证](LICENSE)。游戏美术和商标归各自权利人所有。
+
+---
+
+## English
+
+Check crops, seed supplies, the grain mill and your animals without switching screens. Press **F7** after loading a character. Press **F7** again or **Esc** to close.
+
+- Water eligible plots, harvest ripe crops or pet animals that want attention. Each button runs once. If your bank fills up, free some space and press Harvest again.
+- Review repair costs before spending materials or gold. The quote covers the pens you can afford together. Confirm to pay or cancel to leave them alone. If the price or a pen changes, review the new quote.
+- Adjust the low-stock warning for seeds used by planted or selected crops. Set it to zero to turn it off. The threshold lasts for this character session.
+- Actions affect the current save. Uninstalling will not undo a harvest, a repair or any other action. No unattended farming, purchases or automatic repairs.
+
+### Windows installation
+
+Tested with Melvor Idle 2 v0.11.9-alpha.7 on Windows x64. The panel supports 13 languages.
+
+1. Back up your saves and exit Melvor Idle 2. Download and extract [**Melvor2Aurora-Homestead-0.1.0-win64.zip**](https://github.com/transbot/Melvor2Aurora-Homestead/releases/latest) into its own folder outside the game. The Aurora loader is included.
+2. Double-click `install.cmd` and choose the installation you want. Keep this folder. From Command Prompt, you can instead run `install.cmd -Target Retail` or `install.cmd -Target Playtest`. To choose a path, drag the game folder containing `Melvor2.exe` onto `install.cmd`.
+3. Launch the game as usual. Shortcuts are inactive on the title screen and during offline progress. If another Aurora panel is open, switching panels closes it.
+4. To remove this module, close the game and run `uninstall.cmd` from the same folder. Select the same installation. Keep other Aurora modules in their own folders.
+
+**Language and updates** · The panel follows the game language. [Aurora Localization](https://github.com/transbot/Melvor2Aurora-Localization) is optional. If a game update removes startup files, close the game and run the installer again. If it reports an unfamiliar or changed file, stop and keep the error message. Avoid overwriting game files by hand.
+
+**[Feedback](https://github.com/transbot/Melvor2Aurora-Homestead/issues)** · Include the game and module versions, language, steps, expected and actual results. Remove personal details before sharing a screenshot. Please do not attach your save or game files.
+
+**Build from source** · Windows x64, .NET 10 SDK, Python 3.12 and the managed files from your own game installation. Run `python -B -m unittest discover -s tests` and `dotnet run --project tests/Logic.csproj -c Release` for offline checks. Run `.\build.ps1 -ManagedDir $ManagedDir` in PowerShell after setting `$ManagedDir` to the folder containing `GamesByMalcs.Melvor2.dll` and `GodotSharp.dll`. The single Windows ZIP is written to `artifacts/release`.
+
+An unofficial community mod for Melvor Idle 2. Code licensed under [MIT](LICENSE). Game artwork and trademarks belong to their respective owners.
